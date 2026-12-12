@@ -33,3 +33,5 @@ CSV: https://gearsifted.com/data/free-llm-api-verified-2026.csv
 "Has a free tier" and "has free API calls" are different claims. Two of the five entries here (HuggingFace, Mistral) are on the list **because** their free tier excludes API usage — that is the correction, not a footnote.
 
 Figures re-checked: 2026-12-09. Corrections via issues.
+
+Machine-readable copy: [`data/free-llm-api-limits-2026.csv`](data/free-llm-api-limits-2026.csv) — same rows, same dates.
