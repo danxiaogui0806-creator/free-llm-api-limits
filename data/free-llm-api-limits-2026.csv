@@ -1,0 +1,6 @@
+provider,free_allowance,reset,card,catch,source_doc,last_verified
+Groq,10 RPM / 100 RPD / 1.2K TPM / 3.6K TPD (example: canopylabs models),Per-minute and per-day,Yes,Rate limits are per model and the free plan sits below the Developer plan,console.groq.com/docs/rate-limits,2026-12-09
+OpenRouter,10000 requests/day by default (free models),00:00 UTC daily,Yes,Free-model requests are capped separately from paid; overflow returns 429,openrouter.ai/docs/api-reference/limits,2026-12-09
+Cloudflare Workers AI,10000 Neurons/day,Daily,Yes,Past 10000 Neurons you need Workers Paid at 0.011 USD per 1000 Neurons,developers.cloudflare.com/workers-ai/platform/pricing,2026-12-09
+HuggingFace,No free inference credits by default,n/a,Yes,Free accounts must buy credits or upgrade to PRO,huggingface.co/docs/api-inference/pricing,2026-12-09
+Mistral,Free mode: monthly in-product allowance (Vibe / Studio) with no API usage,Monthly in-product,Yes,Free tier has no API usage at all; allowance is inside the product,docs.mistral.ai billing usage limits,2026-12-09
